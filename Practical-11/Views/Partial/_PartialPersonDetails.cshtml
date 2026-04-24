@@ -1,0 +1,20 @@
+﻿@model Practical_11.Models.Person
+
+<tr>
+    <td>
+        @Html.DisplayFor(x => x.Name)
+    </td>
+    <td>
+        @Html.DisplayFor(x => x.Email)
+    </td>
+    <td>
+        @Html.DisplayFor(x => x.DOB)
+    </td>
+    <td>
+        @Html.DisplayFor(x => x.Address)
+    </td>
+    <td>
+        @Html.ActionLink("Edit", "Edit", new { id = Model.Id }) |
+        @Html.ActionLink("Delete", "Delete", new { id = Model.Id })
+    </td>
+</tr>

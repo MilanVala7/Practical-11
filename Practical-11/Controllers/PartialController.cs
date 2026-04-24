@@ -15,13 +15,6 @@ namespace Practical_11.Controllers
             return View(persons);
         }
 
-        // GET: Partial/Details/5
-        public ActionResult Details(int id)
-        {
-            var person = persons.FirstOrDefault(x => x.Id == id);
-            return View(person);
-        }
-
         // GET: Partial/Create
         public ActionResult Create()
         {

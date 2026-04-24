@@ -198,6 +198,7 @@
     <Content Include="Views\Partial\_PartialDelete.cshtml" />
     <Content Include="Views\Partial\Delete.cshtml" />
     <Content Include="Views\Partial\Index.cshtml" />
+    <Content Include="Views\Partial\_PartialPersonDetails.cshtml" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="App_Data\" />
