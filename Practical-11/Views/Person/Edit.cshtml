@@ -1,0 +1,30 @@
+﻿@model Practical_11.Models.Person
+
+@{
+    ViewBag.Title = "Edit";
+}
+
+<h2>Edit</h2>
+
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+
+    @Html.HiddenFor(x => x.Id)
+
+    <input type="text" name="Name" value="@Model.Name" class="form-control mb-2" />
+    <input type="email" name="Email" value="@Model.Email" class="form-control mb-2" />
+    <input type="date" name="DOB" value="@Model.DOB.ToString("yyyy-MM-dd")" class="form-control mb-2" />
+    <input type="text" name="Address" value="@Model.Address" class="form-control mb-2" />
+
+    <button class="btn btn-primary">Update</button>
+}
+
+<div>
+    @Html.ActionLink("Back to List", "Index")
+</div>
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryval")
+}

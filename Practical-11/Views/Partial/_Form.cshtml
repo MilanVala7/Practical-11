@@ -1,0 +1,32 @@
+﻿@model Practical_11.Models.Person
+
+@using (Html.BeginForm())
+{
+    @Html.HiddenFor(x => x.Id)
+
+    <div>
+        @Html.LabelFor(x => x.Name)
+        @Html.TextBoxFor(x => x.Name, new { @class = "form-control mb-2" })
+    </div>
+
+    <div>
+        @Html.LabelFor(x => x.Email)
+        @Html.TextBoxFor(x => x.Email, new { @class = "form-control mb-2" })
+    </div>
+
+    <div>
+        @Html.LabelFor(x => x.DOB)
+        @Html.TextBoxFor(x => x.DOB, "{0:yyyy-MM-dd}", new { @type = "date", @class = "form-control mb-2" })
+    </div>
+
+    <div>
+        @Html.LabelFor(x => x.Address)
+        @Html.TextBoxFor(x => x.Address, new { @class = "form-control mb-2" })
+    </div>
+
+    <br />
+
+    <button type="submit">
+        @(Model != null && Model.Id > 0 ? "Update" : "Save")
+    </button>
+}
